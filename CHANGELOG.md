@@ -3,6 +3,19 @@
 All notable changes to QuarterDeckLog are listed here, newest first. The app
 shows this list when you click the version number in the footer.
 
+## [0.11.7] - 2026-12-02
+
+### Security
+- Updated sanitize-html, which cleans entry text. The new version closes three security holes.
+- Cleared advisories in two packages used behind the scenes: cross-spawn (critical, affects Windows only) and glob (moderate).
+- Updated the server's session, rate-limit, static-file and database packages, plus React Router and the Vite build tool.
+- Refreshed THIRD_PARTY_NOTICES.md, which had fallen behind the installed package versions.
+
+### Upgrading from 0.11.6
+- Your data is kept. No database changes.
+- Rebuild with `docker compose build --pull` and then `docker compose up -d`.
+- Everyone is signed out once, when the container restarts.
+
 ## [0.11.6] - 2026-11-17
 
 ### Security
