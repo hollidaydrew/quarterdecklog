@@ -3,6 +3,20 @@
 All notable changes to QuarterDeckLog are listed here, newest first. The app
 shows this list when you click the version number in the footer.
 
+## [0.11.8] - 2026-12-27
+
+### Security
+- Updated Fastify, the web server. The new version closes several security holes, including one that could let a request get past a sign-in check if the caller disconnected early.
+- Updated Trix, the entry editor, and the DOMPurify cleaner inside it. The new versions close several holes in how pasted and saved content is cleaned.
+- Updated the API Docs page package, so its supporting files now sit behind the admin sign-in too.
+- Cleared advisories in three packages used behind the scenes: domutils (high), semver (moderate) and minimatch (low).
+- Updated the server's session, static-file and API-description packages, plus React Router and the Vite build tools.
+
+### Upgrading from 0.11.7
+- Your data is kept. No database changes.
+- Rebuild with `docker compose build --pull` and then `docker compose up -d`.
+- Everyone is signed out once, when the container restarts.
+
 ## [0.11.7] - 2026-12-02
 
 ### Security

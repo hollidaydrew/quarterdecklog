@@ -8,11 +8,11 @@ do not edit it by hand.
 
 SQLite, which is compiled into better-sqlite3, is in the public domain (https://sqlite.org/copyright.html).
 
-126 packages. Server: 114. Browser code: 13.
+128 packages. Server: 116. Browser code: 13.
 
 ## License choices
 
-- dompurify@3.4.17: used under Apache-2.0 (offered as MPL-2.0 OR Apache-2.0)
+- dompurify@3.5.2: used under Apache-2.0 (offered as MPL-2.0 OR Apache-2.0)
 
 ================================================================================
 ## 1. Packages under this license text
@@ -47,7 +47,7 @@ SOFTWARE.
 - @fastify/accept-negotiator@2.1.0 (MIT) - https://github.com/fastify/accept-negotiator.git
 - @fastify/ajv-compiler@4.0.6 (MIT) - https://github.com/fastify/ajv-compiler.git
 - @fastify/fast-json-stringify-compiler@5.1.0 (MIT) - https://github.com/fastify/fast-json-stringify-compiler.git
-- @fastify/swagger-ui@6.1.3 (MIT) - https://github.com/fastify/fastify-swagger-ui.git
+- @fastify/swagger-ui@6.1.5 (MIT) - https://github.com/fastify/fastify-swagger-ui.git
 
 MIT License
 
@@ -76,7 +76,8 @@ SOFTWARE.
 
 - @fastify/cookie@11.1.5 (MIT) - https://github.com/fastify/fastify-cookie.git
 - @fastify/static@10.1.12 (MIT) - https://github.com/fastify/fastify-static.git
-- @fastify/swagger@9.9.4 (MIT) - https://github.com/fastify/fastify-swagger.git
+- @fastify/static@11.0.0 (MIT) - https://github.com/fastify/fastify-static.git
+- @fastify/swagger@9.10.0 (MIT) - https://github.com/fastify/fastify-swagger.git
 - fastify-plugin@6.0.0 (MIT) - https://github.com/fastify/fastify-plugin.git
 
 MIT License
@@ -272,7 +273,7 @@ SOFTWARE.
 ================================================================================
 ## 10. Packages under this license text
 
-- @fastify/session@11.2.1 (MIT) - https://github.com/fastify/session.git
+- @fastify/session@11.2.2 (MIT) - https://github.com/fastify/session.git
 
 MIT License
 
@@ -300,7 +301,7 @@ SOFTWARE.
 ================================================================================
 ## 11. Packages under this license text
 
-- @isaacs/nonrecursive-glob-match@1.1.0 (BlueOak-1.0.0)
+- @isaacs/nonrecursive-glob-match@1.1.13 (BlueOak-1.0.0) - https://github.com/isaacs/nonrecursive-glob-match.git
 - lru-cache@11.5.3 (BlueOak-1.0.0) - ssh://git@github.com/isaacs/node-lru-cache.git
 - minipass@7.1.3 (BlueOak-1.0.0) - https://github.com/isaacs/minipass
 - path-scurry@3.0.0 (BlueOak-1.0.0) - https://github.com/isaacs/path-scurry
@@ -460,7 +461,7 @@ MIT License
 ================================================================================
 ## 16. Packages under this license text
 
-- @vitejs/plugin-react@6.3.0 (MIT) - https://github.com/vitejs/vite-plugin-react.git
+- @vitejs/plugin-react@6.4.0 (MIT) - https://github.com/vitejs/vite-plugin-react.git
 
 MIT License
 
@@ -706,7 +707,7 @@ SOFTWARE.
 ================================================================================
 ## 25. Packages under this license text
 
-- brace-expansion@5.0.13 (MIT) - https://github.com/juliangruber/brace-expansion.git
+- brace-expansion@5.1.6 (MIT) - https://github.com/juliangruber/brace-expansion.git
 
 MIT License
 
@@ -953,7 +954,7 @@ THE SOFTWARE.
 ================================================================================
 ## 34. Packages under this license text
 
-- dom-serializer@3.1.1 (MIT) - git://github.com/cheeriojs/dom-serializer.git
+- dom-serializer@3.2.0 (MIT) - https://github.com/cheeriojs/dom-serializer.git
 
 Copyright © 2022 The Cheerio contributors
 
@@ -968,8 +969,9 @@ THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR I
 
 - domelementtype@3.0.0 (BSD-2-Clause) - git://github.com/fb55/domelementtype.git
 - domhandler@6.0.1 (BSD-2-Clause) - git://github.com/fb55/domhandler.git
-- domutils@4.0.2 (BSD-2-Clause) - git://github.com/fb55/domutils.git
+- domutils@4.1.2 (BSD-2-Clause) - git://github.com/fb55/domutils.git
 - entities@8.1.0 (BSD-2-Clause) - https://github.com/fb55/entities.git
+- entities@9.0.0 (BSD-2-Clause) - https://github.com/fb55/entities.git
 
 Copyright (c) Felix Böhm
 All rights reserved.
@@ -986,7 +988,7 @@ EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ================================================================================
 ## 36. Packages under this license text
 
-- dompurify@3.4.17 ((MPL-2.0 OR Apache-2.0)) - git://github.com/cure53/DOMPurify.git
+- dompurify@3.5.2 ((MPL-2.0 OR Apache-2.0)) - git://github.com/cure53/DOMPurify.git
 
 Apache License
                            Version 2.0, January 2004
@@ -1765,7 +1767,7 @@ The complete list of contributors can be found at:
 ================================================================================
 ## 44. Packages under this license text
 
-- fastify@5.12.8 (MIT) - https://github.com/fastify/fastify.git
+- fastify@5.12.10 (MIT) - https://github.com/fastify/fastify.git
 
 MIT License
 
@@ -2058,7 +2060,7 @@ THE SOFTWARE.
 ## 54. Packages under this license text
 
 - isexe@2.0.0 (ISC) - https://github.com/isaacs/isexe.git
-- semver@7.8.5 (ISC) - https://github.com/npm/node-semver.git
+- semver@7.8.6 (ISC) - https://github.com/npm/node-semver.git
 - which@2.0.2 (ISC) - git://github.com/isaacs/node-which.git
 
 The ISC License
@@ -2212,7 +2214,7 @@ THE SOFTWARE.
 ================================================================================
 ## 60. Packages under this license text
 
-- minimatch@11.0.8 (BlueOak-1.0.0) - ssh://git@github.com/isaacs/minimatch.git
+- minimatch@11.0.28 (BlueOak-1.0.0) - ssh://git@github.com/isaacs/minimatch.git
 
 # Blue Oak Model License
 
@@ -2743,8 +2745,8 @@ SOFTWARE.
 ================================================================================
 ## 80. Packages under this license text
 
-- react-router-dom@7.18.7 (MIT) - https://github.com/remix-run/react-router
-- react-router@7.18.7 (MIT) - https://github.com/remix-run/react-router
+- react-router-dom@7.18.8 (MIT) - https://github.com/remix-run/react-router
+- react-router@7.18.8 (MIT) - https://github.com/remix-run/react-router
 
 MIT License
 
@@ -3219,7 +3221,7 @@ SOFTWARE.
 ================================================================================
 ## 99. Packages under this license text
 
-- trix@2.1.19 (MIT) - https://github.com/basecamp/trix.git
+- trix@2.1.21 (MIT) - https://github.com/basecamp/trix.git
 
 Copyright (c) 37signals, LLC
 
@@ -3245,7 +3247,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ================================================================================
 ## 100. Packages under this license text
 
-- vite@8.4.1 (MIT) - https://github.com/vitejs/vite.git
+- vite@8.4.6 (MIT) - https://github.com/vitejs/vite.git
 
 # Vite core license
 Vite is released under the MIT license:
@@ -3942,36 +3944,6 @@ Repository: https://github.com/Rich-Harris/estree-walker
 
 ---------------------------------------
 
-## etag
-License: MIT
-By: Douglas Christopher Wilson, David Björklund
-Repository: https://github.com/jshttp/etag
-
-> (The MIT License)
-> 
-> Copyright (c) 2014-2016 Douglas Christopher Wilson
-> 
-> Permission is hereby granted, free of charge, to any person obtaining
-> a copy of this software and associated documentation files (the
-> 'Software'), to deal in the Software without restriction, including
-> without limitation the rights to use, copy, modify, merge, publish,
-> distribute, sublicense, and/or sell copies of the Software, and to
-> permit persons to whom the Software is furnished to do so, subject to
-> the following conditions:
-> 
-> The above copyright notice and this permission notice shall be
-> included in all copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND,
-> EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-> MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-> IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-> CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-> TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
-> SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
----------------------------------------
-
 ## finalhandler
 License: MIT
 By: Douglas Christopher Wilson
@@ -4437,7 +4409,7 @@ Repository: https://github.com/lodash/lodash
 ## magic-string
 License: MIT
 By: Rich Harris
-Repository: https://github.com/Rich-Harris/magic-string
+Repository: https://github.com/made-in-common/magic-string
 
 > Copyright 2018 Rich Harris
 > 
